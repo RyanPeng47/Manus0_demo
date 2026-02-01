@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manus Chat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="chat-container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-content">
+                <h1 class="brand">Manus</h1>
+                <div class="header-meta">
+                    <span class="status-indicator"></span>
+                    <span class="status-text">在线</span>
+                </div>
+            </div>
+            <div class="header-decoration"></div>
+        </header>
+
+        <!-- Messages Area -->
+        <div class="messages-wrapper">
+            <div class="messages-container" id="messagesContainer">
+                <!-- Welcome message -->
+                <div class="message-group system-group">
+                    <div class="message system-message">
+                        <div class="message-content">
+                            <p>欢迎使用 Manus 聊天界面</p>
+                        </div>
+                        <div class="message-timestamp">刚刚</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Input Area -->
+        <div class="input-wrapper">
+            <div class="input-decoration"></div>
+            <div class="input-container">
+                <div class="input-group">
+                    <textarea
+                        id="messageInput"
+                        class="message-input"
+                        placeholder="输入消息..."
+                        rows="1"
+                    ></textarea>
+                    <button id="sendButton" class="send-button">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M22 2L11 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        <span>发送</span>
+                    </button>
+                </div>
+                <div class="input-hint">按 Enter 发送，Shift + Enter 换行</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
